@@ -1,0 +1,2 @@
+Welcome to the sirleirainha wiki!
+Quando você se sentir sozinho lembre em que alguns lugares do mundo existe alguém que te ama no mesmo momento você olhar para o céu é a sim estaremos olhando para o mesmo céu e nossas pensamentos se cruza no espaço e na distancia e não existirá mares e nem montanhas entre nós é você não se sentirá mais sozinhos  desiste alguém que te ama ai Love tu Sirlei de Fatima Barreiro 
